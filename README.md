@@ -1,5 +1,5 @@
 
-# Hi, I'm Emma! 👋
+# Hi, I'm Emma!
 
 **Electrical Engineer | M.S. Electrical Engineering @ NYU Tandon**
 
