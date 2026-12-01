@@ -26,13 +26,6 @@ I enjoy turning unconventional ideas into functional systems, from levitating ob
 | Robotics | ROS 2, MuJoCo, NumPy |
 | Engineering Design | SolidWorks, Circuit Simulation, Hardware Testing |
 
-## Selected Projects
-
-- **Ultrasonic Acoustic Levitation:** Non-contact object manipulation using ultrasonic standing waves.
-- **FPGA-Based Metal Detector:** Analog signal conditioning and digital object classification using Verilog.
-- **Robotic Manipulation & Localization:** Forward and inverse kinematics, computer vision, and particle filters.
-- **Thermal System Digital Twin:** Physics-based modeling and system identification.
-
 ## Education
 
 **New York University – Tandon School of Engineering**  
